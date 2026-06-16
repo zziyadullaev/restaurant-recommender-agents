@@ -1,0 +1,463 @@
+[
+  {
+    "id": "rest-001",
+    "name": "Bella Napoli",
+    "cuisine": "Italian",
+    "price_level": 3,
+    "rating": 4.6,
+    "location": "Downtown",
+    "address": "142 Main Street, Downtown",
+    "description": "Authentic Neapolitan pizzeria and trattoria with wood-fired ovens imported from Italy. Known for hand-stretched dough and San Marzano tomato sauce.",
+    "reviews": [
+      "The margherita pizza here is the closest thing to Naples I've found in the city. Perfect char on the crust.",
+      "Incredible pasta dishes and a warm, rustic atmosphere. The truffle risotto is a must-try.",
+      "A bit pricey but worth every penny. The tiramisu is heavenly."
+    ],
+    "tags": ["pizza", "pasta", "wood-fired", "romantic", "date-night"],
+    "latitude": 40.7128,
+    "longitude": -74.006
+  },
+  {
+    "id": "rest-002",
+    "name": "Sakura Omakase",
+    "cuisine": "Japanese",
+    "price_level": 4,
+    "rating": 4.9,
+    "location": "Midtown",
+    "address": "89 East 52nd Street, Midtown",
+    "description": "Intimate 12-seat omakase counter where Chef Tanaka crafts seasonal tasting menus using fish flown in daily from Tsukiji Market.",
+    "reviews": [
+      "A transcendent dining experience. Each piece of nigiri was perfect. Worth the splurge.",
+      "Chef Tanaka's knife skills are mesmerizing. The uni was the freshest I've ever had.",
+      "Reservation took 3 months but absolutely worth the wait. Best sushi in the city.",
+      "The seasonal tasting menu tells a story through each course. Pure artistry."
+    ],
+    "tags": ["sushi", "omakase", "fine-dining", "tasting-menu", "special-occasion"],
+    "latitude": 40.7549,
+    "longitude": -73.9724
+  },
+  {
+    "id": "rest-003",
+    "name": "El Mariachi Cantina",
+    "cuisine": "Mexican",
+    "price_level": 2,
+    "rating": 4.3,
+    "location": "Brooklyn",
+    "address": "267 Bedford Avenue, Brooklyn",
+    "description": "Vibrant cantina serving regional Mexican cuisine from Oaxaca and Puebla. Famous for mole negro and handmade corn tortillas.",
+    "reviews": [
+      "The mole is complex and deeply flavored - clearly made from scratch. Pairs perfectly with their mezcal selection.",
+      "Best tacos al pastor in Brooklyn. The pineapple is perfectly caramelized.",
+      "Fun atmosphere with live mariachi on weekends. Great margaritas too."
+    ],
+    "tags": ["tacos", "mole", "margaritas", "lively", "casual"],
+    "latitude": 40.7142,
+    "longitude": -73.9612
+  },
+  {
+    "id": "rest-004",
+    "name": "Taj Palace",
+    "cuisine": "Indian",
+    "price_level": 2,
+    "rating": 4.4,
+    "location": "Upper East Side",
+    "address": "1245 Lexington Avenue, Upper East Side",
+    "description": "Family-owned North Indian restaurant specializing in tandoori dishes and rich curries. Their butter chicken recipe has been passed down three generations.",
+    "reviews": [
+      "The butter chicken is absolutely divine - creamy, rich, and perfectly spiced. Best I've had outside of Delhi.",
+      "Generous portions and friendly service. The garlic naan is pillowy and addictive.",
+      "Great lunch buffet with incredible variety. The biryani is fragrant and well-layered.",
+      "A neighborhood gem. Their lamb rogan josh has wonderful depth of flavor."
+    ],
+    "tags": ["curry", "tandoori", "naan", "family-friendly", "lunch-buffet"],
+    "latitude": 40.7736,
+    "longitude": -73.9566
+  },
+  {
+    "id": "rest-005",
+    "name": "Golden Dragon",
+    "cuisine": "Chinese",
+    "price_level": 2,
+    "rating": 4.1,
+    "location": "Chinatown",
+    "address": "58 Mott Street, Chinatown",
+    "description": "Classic Cantonese dim sum house serving over 60 varieties of handmade dumplings and buns from early morning rolling carts.",
+    "reviews": [
+      "Best dim sum in the city. The har gow and siu mai are perfectly steamed. Get here early on weekends.",
+      "Authentic experience with rolling carts. The char siu bao is fluffy and the filling is savory-sweet.",
+      "Great value for the quality. We ordered 15 dishes and barely spent anything."
+    ],
+    "tags": ["dim-sum", "dumplings", "brunch", "group-dining", "authentic"],
+    "latitude": 40.7157,
+    "longitude": -73.9997
+  },
+  {
+    "id": "rest-006",
+    "name": "Le Petit Bistro",
+    "cuisine": "French",
+    "price_level": 3,
+    "rating": 4.5,
+    "location": "West Village",
+    "address": "34 Grove Street, West Village",
+    "description": "Charming French bistro with a zinc bar and sidewalk seating. Classic preparations like steak frites, duck confit, and crème brûlée done to perfection.",
+    "reviews": [
+      "Feels like a Parisian corner bistro. The steak frites with béarnaise is textbook perfect.",
+      "Lovely wine list focused on small French producers. The duck confit is crispy and tender.",
+      "The crème brûlée alone is worth the visit. Wonderful intimate atmosphere for date night."
+    ],
+    "tags": ["bistro", "wine", "romantic", "sidewalk-seating", "classic"],
+    "latitude": 40.7336,
+    "longitude": -74.0027
+  },
+  {
+    "id": "rest-007",
+    "name": "Bangkok Street Kitchen",
+    "cuisine": "Thai",
+    "price_level": 1,
+    "rating": 4.2,
+    "location": "Hell's Kitchen",
+    "address": "412 9th Avenue, Hell's Kitchen",
+    "description": "No-frills Thai street food joint dishing out fiery curries, pad thai, and som tum. Spice levels are authentic and not toned down.",
+    "reviews": [
+      "Finally, Thai food that doesn't hold back on the heat! The green curry is incredible.",
+      "Best pad thai I've found - not too sweet, great wok char. Quick and affordable.",
+      "The papaya salad is perfectly balanced between spicy, sour, and sweet. Feels like Bangkok."
+    ],
+    "tags": ["spicy", "street-food", "quick", "budget-friendly", "authentic"],
+    "latitude": 40.7601,
+    "longitude": -73.9942
+  },
+  {
+    "id": "rest-008",
+    "name": "Smoke & Oak BBQ",
+    "cuisine": "American",
+    "price_level": 2,
+    "rating": 4.3,
+    "location": "Williamsburg",
+    "address": "178 Wythe Avenue, Williamsburg",
+    "description": "Texas-style barbecue smoked low and slow over post oak. Brisket, ribs, and house-made sausages with classic sides.",
+    "reviews": [
+      "The brisket has a perfect smoke ring and melts in your mouth. Bark is phenomenal.",
+      "Their burnt ends are addictive. Great craft beer selection to pair with the meats.",
+      "Legit Texas BBQ in Brooklyn. The mac and cheese and coleslaw are perfect sides.",
+      "Lines can be long on weekends but it moves fast. Worth every minute of waiting."
+    ],
+    "tags": ["barbecue", "smoked-meats", "craft-beer", "casual", "takeout"],
+    "latitude": 40.7196,
+    "longitude": -73.9618
+  },
+  {
+    "id": "rest-009",
+    "name": "Aegean Blue",
+    "cuisine": "Greek",
+    "price_level": 3,
+    "rating": 4.4,
+    "location": "Astoria",
+    "address": "31-05 Broadway, Astoria",
+    "description": "Modern Greek taverna featuring fresh seafood, mezze platters, and grilled lamb. Outdoor garden transports you to the Greek islands.",
+    "reviews": [
+      "The grilled octopus is tender and smoky. Beautiful outdoor space in the back garden.",
+      "Fresh fish prepared simply and perfectly. The lemon potatoes are addictive.",
+      "Great mezze spread for sharing. The tzatziki and hummus are house-made and excellent."
+    ],
+    "tags": ["seafood", "mezze", "outdoor-dining", "mediterranean", "grilled"],
+    "latitude": 40.7627,
+    "longitude": -73.9229
+  },
+  {
+    "id": "rest-010",
+    "name": "Seoul Kitchen",
+    "cuisine": "Korean",
+    "price_level": 2,
+    "rating": 4.5,
+    "location": "Koreatown",
+    "address": "9 West 32nd Street, Koreatown",
+    "description": "24-hour Korean BBQ and comfort food spot with tabletop grills. Known for premium galbi, spicy kimchi jjigae, and soju cocktails.",
+    "reviews": [
+      "The galbi is marinated to perfection. Love grilling at the table - fun experience.",
+      "Open late and always delivers. The kimchi jjigae hits the spot after a long night.",
+      "Banchan spread is generous and always fresh. The bulgogi is tender and flavorful.",
+      "Great group dining spot. The soju cocktails are dangerously easy to drink."
+    ],
+    "tags": ["bbq", "late-night", "group-dining", "tabletop-grill", "soju"],
+    "latitude": 40.7479,
+    "longitude": -73.9877
+  },
+  {
+    "id": "rest-011",
+    "name": "Spice Route",
+    "cuisine": "Indian",
+    "price_level": 3,
+    "rating": 4.7,
+    "location": "Tribeca",
+    "address": "88 Hudson Street, Tribeca",
+    "description": "Modern Indian fine dining reimagining classic dishes with contemporary techniques. Tasting menus feature molecular gastronomy meets traditional spice profiles.",
+    "reviews": [
+      "A revelation. The deconstructed samosa is genius. Indian food elevated to art.",
+      "The tasting menu tells the story of Indian cuisine through a modern lens. Every course surprises.",
+      "Stunning presentation and bold flavors. The chai-infused dessert is unforgettable."
+    ],
+    "tags": ["modern-indian", "tasting-menu", "fine-dining", "innovative", "special-occasion"],
+    "latitude": 40.7195,
+    "longitude": -74.0089
+  },
+  {
+    "id": "rest-012",
+    "name": "Casa Verde",
+    "cuisine": "Mexican",
+    "price_level": 1,
+    "rating": 4.0,
+    "location": "East Village",
+    "address": "206 East 7th Street, East Village",
+    "description": "Counter-service taqueria specializing in Baja-style fish tacos, burritos, and agua frescas. Fresh, fast, and affordable.",
+    "reviews": [
+      "Best fish tacos in the East Village. Crispy beer-battered with perfect slaw and crema.",
+      "Quick, cheap, and delicious. The carnitas burrito is massive and flavorful.",
+      "Love their agua frescas, especially the horchata. Great late-night option."
+    ],
+    "tags": ["tacos", "burritos", "quick-service", "late-night", "budget-friendly"],
+    "latitude": 40.7264,
+    "longitude": -73.9838
+  },
+  {
+    "id": "rest-013",
+    "name": "Maison Première",
+    "cuisine": "French",
+    "price_level": 4,
+    "rating": 4.8,
+    "location": "Williamsburg",
+    "address": "298 Bedford Avenue, Williamsburg",
+    "description": "New Orleans-inspired French cocktail bar and oyster house. Extensive raw bar, absinthe service, and pre-Prohibition cocktails in a gilded setting.",
+    "reviews": [
+      "The oyster selection is extraordinary. Impeccable cocktails in a gorgeous space.",
+      "Feels like stepping into a 1920s Parisian salon. The absinthe service is a must-try experience.",
+      "Brunch here is magical. The eggs Sardou and French 75 are perfection.",
+      "One of the most beautiful bar spaces in NYC. Cocktails are inventive yet classic."
+    ],
+    "tags": ["oysters", "cocktails", "brunch", "elegant", "bar"],
+    "latitude": 40.7147,
+    "longitude": -73.9612
+  },
+  {
+    "id": "rest-014",
+    "name": "Pho Saigon",
+    "cuisine": "Vietnamese",
+    "price_level": 1,
+    "rating": 4.3,
+    "location": "Chinatown",
+    "address": "113 Baxter Street, Chinatown",
+    "description": "Family-run Vietnamese noodle house famous for rich 24-hour bone broth pho and crispy banh mi sandwiches. Cash only.",
+    "reviews": [
+      "The pho broth is incredibly deep and aromatic. You can taste the hours of simmering.",
+      "Best banh mi in the area - crispy baguette, perfect pickled vegetables, generous fillings.",
+      "No-frills spot but the food speaks for itself. The rare beef pho is perfection."
+    ],
+    "tags": ["pho", "noodles", "banh-mi", "cash-only", "comfort-food"],
+    "latitude": 40.7164,
+    "longitude": -73.9998
+  },
+  {
+    "id": "rest-015",
+    "name": "The Rustic Table",
+    "cuisine": "American",
+    "price_level": 3,
+    "rating": 4.5,
+    "location": "Upper West Side",
+    "address": "452 Amsterdam Avenue, Upper West Side",
+    "description": "Farm-to-table American restaurant with seasonal menus sourced from local Hudson Valley farms. Known for craft cocktails and weekend brunch.",
+    "reviews": [
+      "Every dish showcases the quality of ingredients. The roasted chicken is simple but extraordinary.",
+      "Beautiful seasonal menu that changes often. The burrata with heirloom tomatoes was sublime.",
+      "Excellent brunch spot. The buttermilk pancakes with seasonal fruit compote are fluffy perfection.",
+      "Great wine and cocktail program. The old fashioned with house maple syrup is my go-to."
+    ],
+    "tags": ["farm-to-table", "seasonal", "brunch", "craft-cocktails", "organic"],
+    "latitude": 40.7831,
+    "longitude": -73.9712
+  },
+  {
+    "id": "rest-016",
+    "name": "Szechuan House",
+    "cuisine": "Chinese",
+    "price_level": 2,
+    "rating": 4.2,
+    "location": "Flushing",
+    "address": "135-20 40th Road, Flushing",
+    "description": "Fiery Szechuan restaurant specializing in numbing mala dishes, dan dan noodles, and twice-cooked pork. Authentic heat levels that don't compromise.",
+    "reviews": [
+      "The mapo tofu has that perfect mala numbing sensation. Incredibly authentic.",
+      "Dan dan noodles are rich, spicy, and deeply savory. Like eating in Chengdu.",
+      "Not for the faint of heart but the flavors are extraordinary. Twice-cooked pork is a standout."
+    ],
+    "tags": ["spicy", "szechuan", "noodles", "authentic", "numbing"],
+    "latitude": 40.7593,
+    "longitude": -73.8305
+  },
+  {
+    "id": "rest-017",
+    "name": "Ethiopian Garden",
+    "cuisine": "Ethiopian",
+    "price_level": 2,
+    "rating": 4.3,
+    "location": "Harlem",
+    "address": "1567 Frederick Douglass Blvd, Harlem",
+    "description": "Community-centered Ethiopian restaurant serving traditional platters on injera. Vegetarian-friendly with rich stews, lentils, and house-roasted coffee ceremony.",
+    "reviews": [
+      "The combination platter is a feast of flavors and textures. Love eating with injera.",
+      "Best doro wat in the city - perfectly spiced with a rich berbere sauce.",
+      "The coffee ceremony is a wonderful cultural experience. Vegetarian options are outstanding.",
+      "Warm, welcoming atmosphere. Great for adventurous eaters and groups."
+    ],
+    "tags": ["injera", "vegetarian-friendly", "coffee-ceremony", "communal", "cultural"],
+    "latitude": 40.8021,
+    "longitude": -73.9568
+  },
+  {
+    "id": "rest-018",
+    "name": "Nonna's Kitchen",
+    "cuisine": "Italian",
+    "price_level": 2,
+    "rating": 4.4,
+    "location": "Little Italy",
+    "address": "87 Mulberry Street, Little Italy",
+    "description": "Old-school Italian-American red sauce joint with checkered tablecloths and Sinatra on the jukebox. Massive portions of homestyle cooking.",
+    "reviews": [
+      "Like eating at my grandmother's house. The eggplant parm is legendary - thick and cheesy.",
+      "Huge portions of classic Italian-American comfort food. The meatballs are baseball-sized.",
+      "Old school charm that's getting harder to find. Their Sunday gravy is the real deal."
+    ],
+    "tags": ["italian-american", "comfort-food", "large-portions", "classic", "family-friendly"],
+    "latitude": 40.7191,
+    "longitude": -73.9973
+  },
+  {
+    "id": "rest-019",
+    "name": "Chez Laurent",
+    "cuisine": "French",
+    "price_level": 4,
+    "rating": 4.7,
+    "location": "Upper East Side",
+    "address": "785 Madison Avenue, Upper East Side",
+    "description": "Michelin-starred French fine dining with classical technique and modern sensibility. Seasonal prix fixe menus with wine pairings from an award-winning cellar.",
+    "reviews": [
+      "An impeccable dining experience from start to finish. The Dover sole is presented tableside with elegance.",
+      "The sommelier's wine pairing elevated an already outstanding meal. Service is flawless.",
+      "A special occasion restaurant that never disappoints. The foie gras torchon is silky perfection.",
+      "Worth every penny for the level of craft and service. The cheese cart is a joy."
+    ],
+    "tags": ["michelin-star", "prix-fixe", "wine-pairing", "fine-dining", "special-occasion"],
+    "latitude": 40.7725,
+    "longitude": -73.9654
+  },
+  {
+    "id": "rest-020",
+    "name": "Masala Dosa House",
+    "cuisine": "Indian",
+    "price_level": 1,
+    "rating": 4.1,
+    "location": "Jackson Heights",
+    "address": "73-10 37th Avenue, Jackson Heights",
+    "description": "South Indian vegetarian restaurant specializing in crispy dosas, fluffy idlis, and flavorful sambar. Quick, affordable, and wholly authentic.",
+    "reviews": [
+      "The masala dosa is enormous, paper-thin, and crispy. Served with excellent chutneys.",
+      "Incredible value for authentic South Indian food. The idli sambar is comfort in a bowl.",
+      "Quick service and consistently good. The uttapam with vegetables is my regular order."
+    ],
+    "tags": ["dosa", "vegetarian", "south-indian", "budget-friendly", "quick-service"],
+    "latitude": 40.7497,
+    "longitude": -73.8832
+  },
+  {
+    "id": "rest-021",
+    "name": "Izakaya Tanuki",
+    "cuisine": "Japanese",
+    "price_level": 2,
+    "rating": 4.4,
+    "location": "East Village",
+    "address": "119 St Marks Place, East Village",
+    "description": "Lively Japanese pub serving small plates, yakitori skewers, and craft sake. Late-night menu and a cozy basement bar with Japanese whisky.",
+    "reviews": [
+      "Perfect spot for sake and snacks. The chicken tsukune yakitori is juicy and smoky.",
+      "Great late-night izakaya vibes. The karaage is impossibly crispy and the highballs are refreshing.",
+      "Love the small plate format for trying many things. The grilled miso eggplant is a standout.",
+      "Excellent Japanese whisky selection in the basement bar. Yakitori is grilled to perfection."
+    ],
+    "tags": ["izakaya", "yakitori", "sake", "late-night", "small-plates"],
+    "latitude": 40.7282,
+    "longitude": -73.9857
+  },
+  {
+    "id": "rest-022",
+    "name": "La Taqueria Roja",
+    "cuisine": "Mexican",
+    "price_level": 1,
+    "rating": 3.9,
+    "location": "Sunset Park",
+    "address": "5012 5th Avenue, Sunset Park",
+    "description": "Hole-in-the-wall taqueria with a devoted following for their birria tacos and consomé. Family recipes from Jalisco served fresh daily.",
+    "reviews": [
+      "The birria tacos are life-changing. Crispy, cheesy, with that rich consomé for dipping.",
+      "Authentic Jalisco flavors at unbeatable prices. Don't skip the consomé.",
+      "Small space, big flavors. The horchata is house-made and creamy."
+    ],
+    "tags": ["birria", "tacos", "authentic", "cash-only", "hidden-gem"],
+    "latitude": 40.6456,
+    "longitude": -74.0113
+  },
+  {
+    "id": "rest-023",
+    "name": "The Steakhouse on Park",
+    "cuisine": "American",
+    "price_level": 4,
+    "rating": 4.6,
+    "location": "Midtown",
+    "address": "100 Park Avenue, Midtown",
+    "description": "Classic New York steakhouse with USDA Prime dry-aged cuts, tableside Caesar salads, and an extensive bourbon collection. Power lunch destination.",
+    "reviews": [
+      "The 28-day dry-aged porterhouse is steak perfection. Incredible crust, buttery interior.",
+      "Old-school steakhouse done right. Creamed spinach and hash browns are essential sides.",
+      "Perfect business dinner spot. The service is attentive without being intrusive.",
+      "Their bourbon selection is one of the best in the city. Pairs wonderfully with the ribeye."
+    ],
+    "tags": ["steakhouse", "dry-aged", "bourbon", "business-dining", "classic"],
+    "latitude": 40.7516,
+    "longitude": -73.9778
+  },
+  {
+    "id": "rest-024",
+    "name": "Pad Thai Express",
+    "cuisine": "Thai",
+    "price_level": 1,
+    "rating": 3.8,
+    "location": "Financial District",
+    "address": "22 Maiden Lane, Financial District",
+    "description": "Fast-casual Thai lunch spot popular with office workers. Quick service, generous portions, and reliable Thai classics at budget prices.",
+    "reviews": [
+      "Great lunch option downtown. The pad see ew has nice wok char and is ready in minutes.",
+      "Reliable and affordable. Not the most authentic but consistently satisfying.",
+      "Perfect for a quick Thai fix. Green curry is creamy and has good heat."
+    ],
+    "tags": ["quick-service", "lunch", "affordable", "delivery", "office-lunch"],
+    "latitude": 40.7085,
+    "longitude": -74.0078
+  },
+  {
+    "id": "rest-025",
+    "name": "Trattoria Roma",
+    "cuisine": "Italian",
+    "price_level": 3,
+    "rating": 4.5,
+    "location": "SoHo",
+    "address": "156 Prince Street, SoHo",
+    "description": "Roman-style trattoria focused on cacio e pepe, carbonara, and amatriciana. Handmade pastas daily with a curated Italian wine list.",
+    "reviews": [
+      "The cacio e pepe is executed flawlessly - creamy, peppery, and deceptively simple.",
+      "Finally, proper Roman pasta in NYC. The carbonara has that silky egg sauce perfection.",
+      "Intimate space with a lovely Italian wine selection. The amatriciana has beautiful guanciale.",
+      "Handmade pasta makes all the difference. You can taste the care in every dish."
+    ],
+    "tags": ["pasta", "roman", "handmade", "wine", "intimate"],
+    "latitude": 40.7237,
+    "longitude": -73.9992
+  }
+]

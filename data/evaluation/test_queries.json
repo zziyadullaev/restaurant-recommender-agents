@@ -1,0 +1,231 @@
+[
+  {
+    "query": "Find me the best Italian restaurant downtown",
+    "category": "cuisine_and_location",
+    "expected": {
+      "should_mention": ["Italian", "Downtown"],
+      "cuisine_filter": "Italian",
+      "location_filter": "Downtown",
+      "min_results": 1,
+      "expected_restaurants": ["Bella Napoli"],
+      "description": "Should recommend Bella Napoli as it is the Italian restaurant in Downtown"
+    }
+  },
+  {
+    "query": "What's a good sushi place in Midtown?",
+    "category": "cuisine_and_location",
+    "expected": {
+      "should_mention": ["Japanese", "Midtown"],
+      "cuisine_filter": "Japanese",
+      "location_filter": "Midtown",
+      "min_results": 1,
+      "expected_restaurants": ["Sakura Omakase"],
+      "description": "Should recommend Sakura Omakase as the top Japanese restaurant in Midtown"
+    }
+  },
+  {
+    "query": "I want cheap tacos in Brooklyn",
+    "category": "combined_preference",
+    "expected": {
+      "should_mention": ["Mexican", "Brooklyn"],
+      "cuisine_filter": "Mexican",
+      "location_filter": "Brooklyn",
+      "max_price_level": 2,
+      "min_results": 1,
+      "expected_restaurants": ["El Mariachi Cantina"],
+      "description": "Should recommend El Mariachi Cantina (Mexican, Brooklyn, price_level 2)"
+    }
+  },
+  {
+    "query": "Compare prices between Bella Napoli and Sakura Omakase",
+    "category": "price_comparison",
+    "expected": {
+      "should_use_tool": "price_compare",
+      "should_mention": ["Bella Napoli", "Sakura Omakase"],
+      "expected_price_info": {
+        "Bella Napoli": 3,
+        "Sakura Omakase": 4
+      },
+      "description": "Should use price_compare tool and indicate Sakura Omakase is more expensive"
+    }
+  },
+  {
+    "query": "What do people say about Le Petit Bistro?",
+    "category": "review_based",
+    "expected": {
+      "should_use_tool": "review_summary",
+      "should_mention": ["Le Petit Bistro"],
+      "expected_themes": ["French", "steak frites", "date night", "wine"],
+      "description": "Should use review_summary tool and highlight key themes from Le Petit Bistro reviews"
+    }
+  },
+  {
+    "query": "Find fine dining restaurants for a special occasion",
+    "category": "price_focused",
+    "expected": {
+      "min_price_level": 3,
+      "should_mention_any": ["Sakura Omakase", "Chez Laurent", "Spice Route", "Maison Première"],
+      "tags_expected": ["fine-dining", "special-occasion"],
+      "min_results": 1,
+      "description": "Should return high-end restaurants with fine-dining or special-occasion tags"
+    }
+  },
+  {
+    "query": "Best vegetarian-friendly Indian restaurants",
+    "category": "dietary_preference",
+    "expected": {
+      "should_mention": ["vegetarian"],
+      "cuisine_filter": "Indian",
+      "expected_restaurants": ["Masala Dosa House"],
+      "possible_restaurants": ["Masala Dosa House", "Taj Palace"],
+      "min_results": 1,
+      "description": "Should recommend Masala Dosa House (fully vegetarian South Indian) or Taj Palace"
+    }
+  },
+  {
+    "query": "Restaurants near the Upper East Side under $30",
+    "category": "location_and_price",
+    "expected": {
+      "should_mention": ["Upper East Side"],
+      "location_filter": "Upper East Side",
+      "max_price_level": 2,
+      "possible_restaurants": ["Taj Palace"],
+      "min_results": 1,
+      "description": "Should recommend Taj Palace (price_level 2, Upper East Side)"
+    }
+  },
+  {
+    "query": "I want spicy food, what are my options?",
+    "category": "cuisine_specific",
+    "expected": {
+      "should_mention_any": ["Bangkok Street Kitchen", "Szechuan House", "Seoul Kitchen"],
+      "tags_expected": ["spicy"],
+      "min_results": 1,
+      "description": "Should recommend restaurants known for spicy food based on tags and descriptions"
+    }
+  },
+  {
+    "query": "Good brunch spots with outdoor seating",
+    "category": "combined_preference",
+    "expected": {
+      "tags_expected": ["brunch", "outdoor-dining"],
+      "possible_restaurants": ["The Rustic Table", "Aegean Blue", "Maison Première"],
+      "min_results": 1,
+      "description": "Should recommend restaurants with brunch and outdoor-dining/sidewalk-seating tags"
+    }
+  },
+  {
+    "query": "Which Korean BBQ restaurant is open late?",
+    "category": "cuisine_specific",
+    "expected": {
+      "should_mention": ["Korean"],
+      "cuisine_filter": "Korean",
+      "expected_restaurants": ["Seoul Kitchen"],
+      "tags_expected": ["late-night"],
+      "min_results": 1,
+      "description": "Should recommend Seoul Kitchen (Korean, 24-hour, late-night tag)"
+    }
+  },
+  {
+    "query": "Compare Trattoria Roma, Nonna's Kitchen, and Bella Napoli on price",
+    "category": "price_comparison",
+    "expected": {
+      "should_use_tool": "price_compare",
+      "should_mention": ["Trattoria Roma", "Nonna's Kitchen", "Bella Napoli"],
+      "expected_price_info": {
+        "Trattoria Roma": 3,
+        "Nonna's Kitchen": 2,
+        "Bella Napoli": 3
+      },
+      "description": "Should use price_compare and show Nonna's Kitchen is cheapest of the three"
+    }
+  },
+  {
+    "query": "Cheap eats under $15 in Chinatown",
+    "category": "price_focused",
+    "expected": {
+      "location_filter": "Chinatown",
+      "max_price_level": 1,
+      "possible_restaurants": ["Golden Dragon", "Pho Saigon"],
+      "min_results": 1,
+      "description": "Should recommend budget restaurants in Chinatown (price_level 1)"
+    }
+  },
+  {
+    "query": "Affordable Japanese food in East Village",
+    "category": "combined_preference",
+    "expected": {
+      "cuisine_filter": "Japanese",
+      "location_filter": "East Village",
+      "max_price_level": 2,
+      "expected_restaurants": ["Izakaya Tanuki"],
+      "min_results": 1,
+      "description": "Should recommend Izakaya Tanuki (Japanese, East Village, price_level 2)"
+    }
+  },
+  {
+    "query": "Highest rated Thai restaurant",
+    "category": "review_based",
+    "expected": {
+      "cuisine_filter": "Thai",
+      "should_mention": ["Thai"],
+      "expected_restaurants": ["Bangkok Street Kitchen"],
+      "min_rating": 4.0,
+      "min_results": 1,
+      "description": "Should recommend Bangkok Street Kitchen (rating 4.2, highest rated Thai)"
+    }
+  },
+  {
+    "query": "Vegetarian-friendly restaurants with good ambiance",
+    "category": "dietary_preference",
+    "expected": {
+      "tags_expected": ["vegetarian", "vegetarian-friendly"],
+      "possible_restaurants": ["Ethiopian Garden", "Masala Dosa House"],
+      "min_results": 1,
+      "description": "Should recommend restaurants tagged vegetarian-friendly like Ethiopian Garden"
+    }
+  },
+  {
+    "query": "Romantic restaurant for date night in West Village",
+    "category": "combined_preference",
+    "expected": {
+      "location_filter": "West Village",
+      "tags_expected": ["romantic", "date-night"],
+      "expected_restaurants": ["Le Petit Bistro"],
+      "min_results": 1,
+      "description": "Should recommend Le Petit Bistro (West Village, romantic/date-night tags)"
+    }
+  },
+  {
+    "query": "Where can I get good dim sum?",
+    "category": "cuisine_specific",
+    "expected": {
+      "should_mention": ["dim sum"],
+      "expected_restaurants": ["Golden Dragon"],
+      "tags_expected": ["dim-sum"],
+      "min_results": 1,
+      "description": "Should recommend Golden Dragon, the Cantonese dim sum house in Chinatown"
+    }
+  },
+  {
+    "query": "Summarize reviews for Spice Route",
+    "category": "review_based",
+    "expected": {
+      "should_use_tool": "review_summary",
+      "should_mention": ["Spice Route"],
+      "expected_themes": ["modern Indian", "tasting menu", "fine dining", "innovative"],
+      "description": "Should use review_summary and highlight Spice Route's modern Indian fine dining"
+    }
+  },
+  {
+    "query": "Best budget-friendly restaurants for a group dinner",
+    "category": "price_focused",
+    "expected": {
+      "max_price_level": 2,
+      "tags_expected": ["group-dining"],
+      "possible_restaurants": ["Golden Dragon", "Seoul Kitchen", "El Mariachi Cantina"],
+      "min_results": 1,
+      "description": "Should recommend affordable restaurants suitable for groups"
+    }
+  }
+]
